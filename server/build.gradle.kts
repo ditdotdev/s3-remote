@@ -20,7 +20,7 @@ dependencies {
 	implementation("com.google.code.gson:gson:2.15.0")
 	implementation("software.amazon.awssdk:s3:2.59.8")
 	testImplementation("io.kotlintest:kotlintest-runner-junit5:3.4.2")
-	testImplementation("io.mockk:mockk:1.14.12")
+	testImplementation("io.mockk:mockk:1.14.13")
 }// Jar configuration
 group = "dev.dit"
 version = when(project.hasProperty("version")) {
